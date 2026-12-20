@@ -363,6 +363,15 @@ nav {
     width: 100%;
 }
 
+#video-embed {
+    width: 100%;
+}
+
+#video-embed video {
+    aspect-ratio: 16/9;
+    width: 100%;
+}
+
 #description {
     color: white;
     text-align: justify;

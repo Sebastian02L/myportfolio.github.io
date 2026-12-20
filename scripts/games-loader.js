@@ -76,6 +76,7 @@ async function CreateVideogameShowcase(container, videogameInfo) {
         <div id="showcase-columns">
           <div class="showcase-column">
             <div id="youtube-embed"></div>
+            <div id="video-embed"></div>
             <img id="thumb" src="${videogameInfo.thumb}" alt="${videogameInfo.title} Thumbnail"/>
             <br>
             <div id= "itchio-embed-2"></div>
@@ -118,6 +119,14 @@ async function CreateVideogameShowcase(container, videogameInfo) {
             title="" frameborder="0" allow="accelerometer; autoplay; clipboard-write; 
             encrypted-media; gyroscope; picture-in-picture; web-share" 
             referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>`;
+    }
+    if (videogameInfo.video) {
+      const videoEmbed = document.querySelector("#video-embed");
+      videoEmbed.innerHTML = `
+            <video controls>
+              <source src="${videogameInfo.video.src}" type="video/mp4">
+              Your browser does not support the video tag.
+            </video>`;
     }
 }
 

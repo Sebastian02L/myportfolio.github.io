@@ -1,6 +1,6 @@
 [
   {
-    "id": "p-ComingSoonWebGL",
+    "id": "p-ComingSoonAAR",
     "section": "videojuegos",
     "title": "Juego sin título",
     "timeStamp": "2026",
@@ -17,21 +17,62 @@
     "developedIn": "images/Logos/Unity-Logo-Blanco.png"
   },
   {
-    "id": "p-ComingSoonAAR",
+    "id": "p-ProtonTerapy",
     "section": "videojuegos",
-    "title": "Juego sin título",
+    "title": "Proton Therapy Simulator",
     "timeStamp": "2026",
     "icon": "images/Icons/Gamepad.png",
-    "subtitleIntroduction":"Desarrollado en",
+    "subtitleIntroduction":"Developed in",
     "subtitle": "Scientific Videogames<sup>↗</sup>",
     "developerPage" : "https://www.scientificvideogames.com/",
-    "thumb": "images/Games/ComingSoon.png",
-    "description": "¡Mantente atento para más información sobre este próximo juego!",
-    "responsibilities-title": "",
+    "thumb": "images/Games/TDP/MainPage.png",
+    "description": "<b>Simulador WebGL</b> desarrollado para <b>navegadores</b>. Practica la dosimetría de la terapia con protones con esta herramienta interactiva, creada para físicos médicos. Puedes realizar dos ejercicios: Determinar el rango práctico de la energía seleccionada y determinar la dosis por unidad de monitor en un campo escaneado. Ambos se pueden realizar con un haz monoenergético o un haz SOBP. Basado en el código de práctica IAEA TRS-398 (Rev. 1, 2024).</b> <br><br> <a style=\"; color: inherit;\"  href=\"https://protontherapy.scientificvideogames.com/\" target=\"_blank\">Enlace al simulador</a>.",
+    "responsibilities-title": "<strong>Mis contribuciones:</strong>",
     "responsibilities": [
+      {
+        "group": "<b>Flujo del Programa:</b>",
+        "items": [
+          "Diseño e implementación de la arquitectura y el flujo de navegación de la aplicación.",
+          "Uso de Cinemachine para el control orbital de la cámara y el zoom.",
+          "Creación de las funcionalidades principales necesarias para completar los ejercicios, como la selección del detector, la selección de energía, el ajuste de posicionamiento, la configuración del campo de irradiación, el sistema de validación y el control del flujo del programa.",
+          "Creación de la interfaz de usuario del simulador, con separación de secciones y ajuste de altura de los elementos y control de visualización, utilizando los componentes ScrollView y ContentSize."
+        ]
+      },
+      {
+        "group": "<b>Sistemas:</b>",
+        "items": [
+          "Implementación de un puente de comunicación bidireccional entre C# y JavaScript, utilizado para descargar archivos PDF y enviar solicitudes web a otros sistemas y recibir sus respuestas dentro del programa.",
+          "Integración con Firebase para la autenticación de usuarios, utilizando su SDK de JavaScript.",
+          "Integración con Modal, una plataforma web que ejecuta scripts de Python en la nube, utilizada para ejecutar el algoritmo que simula el haz de protones, desarrollado por un equipo de la Universidad de  Santiago de Compostela.",
+          "Implementación de un sistema de validación para asegurar la corrección de las acciones del usuario, utilizando los datos generados por la configuración del usuario en el algoritmo en la nube.",
+          "Implementación de un sistema que utiliza las respuestas del usuario para crear un informe en PDF, utilizando HTML y CSS para construir la hoja de trabajo y JavaScript para escribir el contenido en sus campos correspondientes.",
+          "Desarrollo de controladores que gestionan solo aspectos específicos de la aplicación, asegurando modularidad y separación de responsabilidades, utilizando arquitectura orientada a eventos para manejar la comunicación entre diferentes módulos.",
+          "Implementación de un sistema que mejora la visualización de la posición del detector, permitiendo a los usuarios rastrear y ajustar fácilmente los detectores e incluso establecer su propio origen de coordenadas.",
+          "Implementación de un sistema que permite a los usuarios cambiar la posición de los detectores utilizando controles deslizantes y de paso.",
+          "Uso de ScriptableObject para agrupar y gestionar los datos relacionados con los detectores.",
+          "Cálculo de la posición del detector para traducirla al sistema de coordenadas del algoritmo.",
+          "Creación de una pizarra de Canva para diagramas UML y explicaciones visuales de la arquitectura y el flujo de la aplicación."
+        ]
+      },
+      {
+        "group": "<b>Arte y Efectos Visuales:</b>",
+        "items": [
+          "Programación de un cable similar a un resorte que simula la elasticidad del resorte, utilizando la fórmula paramétrica del círculo y el componente LineRenderer en Unity.",
+          "Programación de un haz extensible, representado por un cilindro, que calcula el punto de impacto y ajusta la escala del cilindro, simulando un comportamiento realista del haz.",
+          "Programación de la animación del IDD que mueve el detector entre las posiciones de medición inicial y final utilizando una interpolación suave.",
+          "Iluminación horneada para la sala de la simulación de terapia con protones, utilizando el sistema de iluminación de Unity.",
+          "Programación de shaders personalizados para efectos visuales y materiales.",
+          "Incorporación de recursos 3D.",
+          "Creación de una transición entre escenas con un fundido blanco.",
+          "Efectos de post-procesado para mejorar la calidad visual."
+        ]
+      }      
     ],
     "developed-with-title": "Desarrollado con",
-    "developedIn": "images/Logos/Unity-Logo-Blanco.png"
+    "developedIn": "images/Logos/Unity-Logo-Blanco.png",
+    "video": {
+      "src": "https://protontherapy.scientificvideogames.com/assets/video/teaser.mp4"
+    }
   },
   {
     "id": "p-GlowAndKnow",
